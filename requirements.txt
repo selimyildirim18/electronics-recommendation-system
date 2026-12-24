@@ -1,0 +1,6 @@
+streamlit
+scikit-learn==1.6.1
+joblib
+pandas==2.3.3
+numpy
+huggingface_hub
